@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/img_6"
+    tools:context=".Receipt_Scan_Activity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp">
+
+        <!-- TOP BAR -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/topBar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:id="@+id/ivBack"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_arrow_back"
+                android:contentDescription="Back"
+                app:tint="#9C27B0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+            <TextView
+                android:id="@+id/tvHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Scan Receipt"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#9C27B0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- TAGLINE -->
+        <TextView
+            android:id="@+id/tvTagline"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="24dp"
+            android:text="Quick scan, smart split ✨"
+            android:textSize="16sp"
+            android:textColor="#6A1B9A"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/topBar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- CAMERA -->
+        <FrameLayout
+            android:id="@+id/cameraPreview"
+            android:layout_width="0dp"
+            android:layout_height="260dp"
+            android:layout_marginHorizontal="24dp"
+            android:background="@drawable/card_rounded_light"
+            app:layout_constraintTop_toBottomOf="@id/tvTagline"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <androidx.camera.view.PreviewView
+                android:id="@+id/previewView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+        </FrameLayout>
+
+        <!-- SCAN BUTTON -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnScan"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_margin="24dp"
+            android:text="Scan Receipt"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#AB47BC"
+            app:cornerRadius="12dp"
+            app:layout_constraintTop_toBottomOf="@id/cameraPreview"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- EXPENSE TITLE -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilExpenseTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="12dp"
+            app:startIconDrawable="@drawable/baseline_edit_24"
+            app:startIconTint="#6A1B9A"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="#6A1B9A"
+            app:layout_constraintTop_toBottomOf="@id/btnScan"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etExpenseTitle"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Expense Title"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- TOTAL AMOUNT -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilTotalAmount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="12dp"
+            app:startIconDrawable="@drawable/ic_money"
+            app:startIconTint="#6A1B9A"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="#6A1B9A"
+            app:layout_constraintTop_toBottomOf="@id/tilExpenseTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTotalAmount"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Total Amount"
+                android:inputType="numberDecimal"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- EXTRACTED ITEMS HEADING -->
+        <TextView
+            android:id="@+id/tvExtractedItems"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="20dp"
+            android:text="Extracted Items"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#6A1B9A"
+            app:layout_constraintTop_toBottomOf="@id/tilTotalAmount"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- ITEMS LIST -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvExtractedItems"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/card_rounded_light_small"
+            android:nestedScrollingEnabled="false"
+            app:layout_constraintTop_toBottomOf="@id/tvExtractedItems"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- ADD FRIENDS -->
+        <LinearLayout
+            android:id="@+id/selectFriendsCard"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/card_rounded_light_small"
+            app:layout_constraintTop_toBottomOf="@id/rvExtractedItems"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_people"
+                app:tint="#6A1B9A"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add Friends to This Expense"
+                android:textStyle="bold"
+                android:textColor="#6A1B9A"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+        <!-- ⭐ SELECTED FRIENDS LIST -->
+        <LinearLayout
+            android:id="@+id/layoutSelectedFriends"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            app:layout_constraintTop_toBottomOf="@id/selectFriendsCard"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_margin="24dp"
+            android:text="Save Expense"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#AB47BC"
+            app:layout_constraintTop_toBottomOf="@id/layoutSelectedFriends"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

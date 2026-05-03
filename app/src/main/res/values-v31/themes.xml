@@ -1,0 +1,12 @@
+<resources>
+    <style name="Base.Theme.SplitSmart" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:windowSplashScreenBackground">@drawable/splashscreen_bg</item>
+
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/light_purple</item>
+
+
+    </style>
+</resources>

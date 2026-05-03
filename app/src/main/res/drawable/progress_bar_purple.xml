@@ -1,0 +1,21 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background (empty track) -->
+    <item android:id="@android:id/background">
+        <shape android:shape="rectangle">
+            <corners android:radius="12dp" />
+            <solid android:color="#D3CCE3"/> <!-- Light grey/lavender -->
+        </shape>
+    </item>
+
+    <!-- Progress (filled part) -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape android:shape="rectangle">
+                <corners android:radius="12dp" />
+                <solid android:color="#C471ED"/> <!-- DARK PURPLE -->
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>

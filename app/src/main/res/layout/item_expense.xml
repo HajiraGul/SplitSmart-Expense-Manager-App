@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:padding="12dp"
+    android:background="@drawable/card_rounded_light_small">
+
+    <!-- TITLE + PERSONAL SHARE -->
+    <TextView
+        android:id="@+id/tvExpenseTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Expense Title"
+        android:textSize="16sp"
+        android:textColor="#333"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/tvTotalAmount"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+    <!-- MONEY ICON (OFF BLACK) -->
+    <ImageView
+        android:id="@+id/iconMoney"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:src="@drawable/ic_money"
+        app:tint="#333333"
+        app:layout_constraintEnd_toStartOf="@+id/tvTotalAmount"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginEnd="4dp"/>
+
+    <!-- TOTAL EXPENSE AMOUNT -->
+    <TextView
+        android:id="@+id/tvTotalAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PKR 0"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:textColor="#333"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
