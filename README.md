@@ -4,6 +4,14 @@ SplitSmart is a modern Android application designed to simplify personal and gro
 
 ---
 
+## 🎥 App Demo
+
+A 2-minute walkthrough showcasing SplitSmart's core features, including receipt scanning, expense splitting, budget tracking, and analytics.
+
+**▶️ [Watch the SplitSmart App Demo](https://drive.google.com/file/d/1HDYD4_r4yogjm9E34J21aivkGq_tgxot/view?usp=sharing)**
+
+---
+
 ## 🚀 Features
 
 - 📸 **Receipt Scanning (OCR)**
@@ -31,10 +39,10 @@ SplitSmart is a modern Android application designed to simplify personal and gro
 
 ## 🛠️ Technologies Used
 
-- **Language:** Kotlin  
-- **IDE:** Android Studio  
-- **UI Design:** XML  
-- **Database:** SQLite  
+- **Language:** Kotlin
+- **IDE:** Android Studio
+- **UI Design:** XML
+- **Database:** SQLite
 - **Libraries & Tools:**
   - CameraX (Camera Integration)
   - ML Kit OCR (Text Recognition)
@@ -46,55 +54,55 @@ SplitSmart is a modern Android application designed to simplify personal and gro
 
 ## 📱 App Workflow
 
-1. Splash Screen → Landing Page  
-2. User Authentication (Login/Signup)  
-3. Dashboard Overview  
-4. Add Expense (Manual / Scan Receipt)  
-5. Split Calculation & Settlement  
-6. Budget Tracking & Analytics  
+1. Splash Screen → Landing Page
+2. User Authentication (Login/Signup)
+3. Dashboard Overview
+4. Add Expense (Manual / Scan Receipt)
+5. Split Calculation & Settlement
+6. Budget Tracking & Analytics
 
 ---
 
 ## 🎯 Objectives
 
-- Simplify shared expense management  
-- Provide transparency in group spending  
-- Enable smart receipt scanning  
-- Help users stay within budget  
+- Simplify shared expense management
+- Provide transparency in group spending
+- Enable smart receipt scanning
+- Help users stay within budget
 
 ---
 
 ## 📸 Key Screens
 
-- Splash & Landing Screen  
-- Login / Signup  
-- Dashboard  
-- Scan Receipt  
-- Add Expense  
-- Friends List  
-- Expense Details  
-- Budget & Analytics  
+- Splash & Landing Screen
+- Login / Signup
+- Dashboard
+- Scan Receipt
+- Add Expense
+- Friends List
+- Expense Details
+- Budget & Analytics
 
 ---
 
 ## 📊 Future Enhancements
 
-- ☁️ Cloud synchronization across devices  
-- 🤖 AI-based expense prediction  
-- 📉 Advanced analytics & reports  
-- 🎨 UI/UX improvements  
+- ☁️ Cloud synchronization across devices
+- 🤖 AI-based expense prediction
+- 📉 Advanced analytics & reports
+- 🎨 UI/UX improvements
 
 ---
 
 ## 👩‍💻 Authors
 
-- Hajira Gul  
+- Hajira Gul
 
 ---
 
 ## 📜 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
